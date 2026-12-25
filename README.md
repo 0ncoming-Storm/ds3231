@@ -97,7 +97,7 @@ gnatmake -P tests/ds3231_selftest.gpr
 ```
 
 An RP2040 HAL implementation is available in the companion crate
-`ds3231_rp2040`.
+`rp2040_i2c1_bus`.
 
 ## Proof status
 
